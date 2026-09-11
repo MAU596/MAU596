@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Marius 👋
 
-<!--
-**MAU596/MAU596** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical consultant working in fleet & service operations, currently transitioning into IT/software.
 
-Here are some ideas to get you started:
+🔧 Day job: coordinating vehicle handovers, fleet management, and technical operations across rent-a-car and long/short-term service departments.
+🤖 I build automation tools to solve real bottlenecks I run into at work — see pinned repos below.
+📚 Currently learning Python and exploring applied AI/automation, aiming for a full move into software.
+🛠️ My current projects are built with AI-assisted development (Claude/ChatGPT) — I design the workflow and logic, and I'm actively learning to write and understand the underlying code myself, not just prompt for it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech I've worked with so far: Google Apps Script, Gmail API, Google Calendar API, Google Sheets API, React Native / Expo, React.
+
+What I'm looking for: entry-level or junior opportunities in software/automation where I can keep building on real problems while growing technically.
+
+📫 Reach me at: serbanmariusptm@yahoo.ro
