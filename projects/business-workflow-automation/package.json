@@ -1,0 +1,14 @@
+{
+  "name": "business-workflow-automation-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free example of request validation and workflow state transitions.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

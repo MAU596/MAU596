@@ -1,0 +1,45 @@
+name: Portfolio CI
+
+on:
+  push:
+    paths:
+      - "projects/python-automation-toolkit/**"
+      - "projects/business-workflow-automation/**"
+      - ".github/workflows/ci.yml"
+  pull_request:
+    paths:
+      - "projects/python-automation-toolkit/**"
+      - "projects/business-workflow-automation/**"
+      - ".github/workflows/ci.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    name: Python automation tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        working-directory: projects/python-automation-toolkit
+        run: python -m unittest -v
+
+  node-tests:
+    name: JavaScript workflow tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run unit tests
+        working-directory: projects/business-workflow-automation
+        run: npm test
