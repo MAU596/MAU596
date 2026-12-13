@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual digital field report preview</title><desc id="desc">A conceptual mobile form mockup with checklist statuses and an automatically generated report preview.</desc>
+<rect width="1000" height="560" rx="28" fill="#eef3f8"/>
+<rect x="64" y="50" width="872" height="460" rx="22" fill="#e1e9f2"/>
+<rect x="110" y="76" width="350" height="410" rx="24" fill="#fff" stroke="#d4deea"/>
+<text x="142" y="119" fill="#2563a6" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">FIELD REPORT / DEMO</text>
+<text x="142" y="158" fill="#172b43" font-family="Arial,sans-serif" font-size="25" font-weight="700">Facility review</text>
+<text x="142" y="184" fill="#718198" font-family="Arial,sans-serif" font-size="13">Fictional community facility</text>
+<g font-family="Arial,sans-serif">
+<rect x="142" y="211" width="286" height="46" rx="10" fill="#f7fafc"/><text x="158" y="239" fill="#24364b" font-size="14">Entrance clear</text><rect x="348" y="222" width="64" height="24" rx="12" fill="#dff4e8"/><text x="380" y="238" fill="#16794b" text-anchor="middle" font-size="11">PASS</text>
+<rect x="142" y="266" width="286" height="46" rx="10" fill="#f7fafc"/><text x="158" y="294" fill="#24364b" font-size="14">Lighting working</text><rect x="348" y="277" width="64" height="24" rx="12" fill="#dff4e8"/><text x="380" y="293" fill="#16794b" text-anchor="middle" font-size="11">PASS</text>
+<rect x="142" y="321" width="286" height="46" rx="10" fill="#f7fafc"/><text x="158" y="349" fill="#24364b" font-size="14">Signage visible</text><rect x="348" y="332" width="64" height="24" rx="12" fill="#fff0d9"/><text x="380" y="348" fill="#a45b08" text-anchor="middle" font-size="11">REVIEW</text>
+<rect x="142" y="376" width="286" height="46" rx="10" fill="#f7fafc"/><text x="158" y="404" fill="#24364b" font-size="14">Equipment present</text><rect x="348" y="387" width="64" height="24" rx="12" fill="#dff4e8"/><text x="380" y="403" fill="#16794b" text-anchor="middle" font-size="11">PASS</text>
+</g>
+<g font-family="Arial,sans-serif">
+<text x="526" y="143" fill="#18324f" font-size="31" font-weight="700">From checklist to report.</text>
+<text x="526" y="181" fill="#64778d" font-size="17">Structured answers are transformed into</text><text x="526" y="206" fill="#64778d" font-size="17">a readable report preview automatically.</text>
+<rect x="526" y="246" width="340" height="164" rx="14" fill="#fff" stroke="#d4deea"/>
+<text x="550" y="279" fill="#2563a6" font-size="11" font-weight="700" letter-spacing="1.5">REPORT PREVIEW</text>
+<text x="550" y="314" fill="#253b53" font-size="14" font-weight="700">Facility review summary</text>
+<path d="M550 329H840" stroke="#e2e8f0"/>
+<text x="550" y="356" fill="#64778d" font-size="12">3 checks passed</text><text x="550" y="380" fill="#a45b08" font-size="12">1 item requires review</text>
+<text x="526" y="465" fill="#8a99aa" font-size="12">CONCEPTUAL UI PREVIEW · LOCAL DEMO ONLY</text>
+</g></svg>
