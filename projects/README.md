@@ -1,28 +1,50 @@
-# Automation Demonstration Projects
+# Automation Portfolio
 
-This portfolio contains independent, educational demonstrations of automation patterns and application workflows. All sample records are fictional. The projects are not connected to employer accounts, customer data, internal systems or proprietary source code.
+A collection of independent demonstrations exploring how repetitive work can be turned into structured, testable digital workflows.
 
-## Projects
+<p>
+  <img src="https://img.shields.io/badge/Portfolio-Business%20Automation-0f766e?style=flat-square" alt="Business automation portfolio">
+  <img src="https://img.shields.io/badge/Sample%20data-Fictional-475569?style=flat-square" alt="Fictional sample data">
+  <img src="https://img.shields.io/badge/Employer%20systems-Not%20connected-475569?style=flat-square" alt="Not connected to employer systems">
+</p>
 
-| Project | Automation problem | Technologies |
-|---|---|---|
-| [Google Workspace Task Automation](google-workspace-task-automation/) | Reduce manual deadline checks and prepare consistent reminder drafts from a task spreadsheet | Google Apps Script, Google Sheets, Gmail |
-| [Python Automation Toolkit](python-automation-toolkit/) | Validate task data, classify deadlines and export an operational report | Python, CSV, unittest |
-| [Business Workflow Automation](business-workflow-automation/) | Validate requests and enforce predictable status transitions | JavaScript, Node.js, node:test |
-| [Digital Inspection App](digital-inspection-app/) | Standardize a mobile field checklist and show completion progress | React Native, Expo |
-| [Service Workflow Demo](service-workflow-demo/) | Fictional request validation and deadline prioritization | Apps Script, JavaScript |
-| [Digital Field Report Demo](field-report-demo/) | Guided checklist and automatic text report preview | React Native, Expo |
+> These projects are independent learning demonstrations. They do not contain or connect to employer source code, accounts, customer data or internal systems.
 
-## Engineering Practices
+## Start here
+
+| Project | Focus | Technologies | Maturity |
+|---|---|---|---|
+| [Google Workspace Task Automation](google-workspace-task-automation/) | Deadline review and human-controlled Gmail draft preparation | Apps Script · Sheets · Gmail | Script example; setup and runtime validation required |
+| [Python Automation Toolkit](python-automation-toolkit/) | CSV validation, deadline classification and report export | Python · unittest | Runnable CLI example; tests in CI |
+| [Business Workflow Automation](business-workflow-automation/) | Request validation, state transitions and activity history | JavaScript · Node.js | Runnable example; tests in CI |
+| [Digital Inspection Workflow App](digital-inspection-app/) | Guided checklist and live inspection progress | React Native · Expo | Mobile UI prototype |
+| [Service Workflow Demo](service-workflow-demo/) | Generic request validation and prioritization | Apps Script · JavaScript | Logic demonstration; runtime validation pending |
+| [Digital Field Report Demo](field-report-demo/) | Checklist-driven report preview | React Native · Expo | UI prototype; device validation pending |
+
+## Workflow patterns
+
+The projects explore a common automation lifecycle:
+
+```mermaid
+flowchart LR
+    A[Capture input] --> B[Validate data]
+    B --> C[Apply business rules]
+    C --> D[Update workflow]
+    D --> E[Report or prepare action]
+    E --> F[Human review]
+```
+
+## Engineering practices
 
 - Input validation and explicit error handling.
 - Small, reusable functions and clear separation of concerns.
-- Human-controlled actions for integrations that can affect external services.
-- Automated tests for core business rules.
-- Documentation of setup steps, permissions, scope and limitations.
+- Predictable workflow states and auditable event history.
+- Human approval for actions that affect external services.
+- Automated tests for core business rules where applicable.
+- Clear setup instructions, permissions and limitations.
 
-## Continuous Integration
+## Quality & testing
 
-The repository includes a GitHub Actions workflow that runs the Python and JavaScript unit tests when relevant project files change.
+The repository's GitHub Actions workflow runs the Python and JavaScript unit tests when relevant files change. Other demonstrations are clearly labelled where manual setup or runtime verification is still required.
 
-These are learning and demonstration projects, not production-ready enterprise systems.
+**[Back to the profile README →](../)**
