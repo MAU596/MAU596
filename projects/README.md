@@ -10,6 +10,8 @@ This portfolio contains independent, educational demonstrations of automation pa
 | [Python Automation Toolkit](python-automation-toolkit/) | Validate task data, classify deadlines and export an operational report | Python, CSV, unittest |
 | [Business Workflow Automation](business-workflow-automation/) | Validate requests and enforce predictable status transitions | JavaScript, Node.js, node:test |
 | [Digital Inspection App](digital-inspection-app/) | Standardize a mobile field checklist and show completion progress | React Native, Expo |
+| [Service Workflow Demo](service-workflow-demo/) | Fictional request validation and deadline prioritization | Apps Script, JavaScript |
+| [Digital Field Report Demo](field-report-demo/) | Guided checklist and automatic text report preview | React Native, Expo |
 
 ## Engineering Practices
 
