@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Marius Șerban — Business Process Automation</title>
+  <desc id="desc">A dark navy portfolio banner with an abstract workflow network of connected nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#172b46"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55d6be"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <path d="M0 300 C240 245 390 360 620 300 S980 225 1200 285" fill="none" stroke="#28425f" stroke-width="1.5" opacity=".7"/>
+  <path d="M0 326 C240 271 390 386 620 326 S980 251 1200 311" fill="none" stroke="#28425f" stroke-width="1" opacity=".45"/>
+  <g opacity=".22" stroke="#6b8aaa" stroke-width="1">
+    <path d="M735 72H1125M735 132H1125M735 192H1125M795 42V250M915 42V250M1035 42V250"/>
+  </g>
+  <g fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+    <path d="M770 150H870V92H960"/>
+    <path d="M870 150V210H960"/>
+    <path d="M960 92H1080V150"/>
+    <path d="M960 210H1080V150"/>
+    <path d="M1080 150H1140"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="770" cy="150" r="8" fill="#55d6be"/>
+    <rect x="858" y="138" width="24" height="24" rx="6" fill="#60a5fa"/>
+    <circle cx="960" cy="92" r="8" fill="#55d6be"/>
+    <circle cx="960" cy="210" r="8" fill="#55d6be"/>
+    <rect x="1068" y="138" width="24" height="24" rx="6" fill="#60a5fa"/>
+    <circle cx="1140" cy="150" r="8" fill="#55d6be"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="76" y="112" fill="#9fb4cb" font-size="16" font-weight="700" letter-spacing="4">AUTOMATION PORTFOLIO</text>
+    <text x="72" y="178" fill="#f8fafc" font-size="53" font-weight="800">MARIUS ȘERBAN</text>
+    <rect x="76" y="207" width="76" height="4" rx="2" fill="url(#accent)"/>
+    <text x="76" y="250" fill="#dbeafe" font-size="23" font-weight="650" letter-spacing="1.3">BUSINESS PROCESS AUTOMATION</text>
+    <text x="76" y="292" fill="#9fb4cb" font-size="17">Operational insight  ·  Workflow design  ·  Practical software</text>
+  </g>
+  <text x="1124" y="326" text-anchor="end" fill="#7892ad" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="2">DESIGN  /  BUILD  /  IMPROVE</text>
+</svg>
