@@ -61,6 +61,8 @@ The projects below are independent demonstrations built with fictional data and 
 | [Python Automation Toolkit](projects/python-automation-toolkit/) | CSV validation, deadline classification and report export | Python |
 | [Business Workflow Automation](projects/business-workflow-automation/) | Request validation, state transitions and activity history | JavaScript, Node.js |
 | [Digital Inspection App](projects/digital-inspection-app/) | Structured mobile checklist and inspection progress summary | React Native, Expo |
+| [Service Workflow Demo](projects/service-workflow-demo/) | Fictional request validation and deadline prioritization | Apps Script, JavaScript |
+| [Digital Field Report Demo](projects/field-report-demo/) | Guided checklist and automatic text report preview | React Native, Expo |
 
 [Browse all projects](projects/)
 
